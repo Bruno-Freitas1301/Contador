@@ -1,2 +1,3 @@
-# atividade_5
-lista 02, atividade 8
+# Contador
+Esse contador conta do primeiro numero selecionado até o ultimo numero selecionado e depois apresenta a quantidade de números entre elese
+
